@@ -1,0 +1,17 @@
+# Compiled Java class files
+*.class
+*.jar
+*.war
+*.ear
+bin/
+out/
+
+# VS Code & IDE settings
+.vscode/
+.idea/
+*.iml
+
+# OS metadata
+Thumbs.db
+desktop.ini
+.DS_Store

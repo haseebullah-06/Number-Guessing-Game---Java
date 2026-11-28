@@ -7,7 +7,7 @@ public class Game {
         Random R = new Random();
         int n;
 
-        int orignalNumber = R.nextInt(1000) + 1;
+        int originalNumber = R.nextInt(1000) + 1;
         int attempts = 0;
 
         System.out.println("|---------- Guess the number (1-1000) ----------|");
@@ -23,10 +23,10 @@ public class Game {
 
             attempts++;
 
-            if (n < orignalNumber) {
+            if (n < originalNumber) {
                 System.out.println("The number is greater than " + n);
             } 
-            else if (n > orignalNumber) {
+            else if (n > originalNumber) {
                 System.out.println("The number is less than " + n);
             } 
             else {
@@ -38,7 +38,7 @@ public class Game {
             
             if (attempts == 10) {
                 System.out.println("Game Over! You lost.");
-                System.out.println("The original number was: " + orignalNumber);
+                System.out.println("The original number was: " + originalNumber);
                 break;
             }
 
