@@ -16,17 +16,18 @@ A console-based number guessing game in Java where you try to guess a random num
 number-guessing-game-java/
 ├── .gitignore
 ├── README.md
-└── Game.java
+└── src/
+    └── Game.java
 ```
 
 ## How to Compile and Run
 
 1. Make sure the **Java Development Kit (JDK)** is installed (`java -version`).
-2. Compile `Game.java`:
+2. Compile `Game.java` (outputting `.class` files into `out/`):
    ```bash
-   javac Game.java
+   javac -d out src/Game.java
    ```
 3. Run the program:
    ```bash
-   java Game
+   java -cp out Game
    ```
